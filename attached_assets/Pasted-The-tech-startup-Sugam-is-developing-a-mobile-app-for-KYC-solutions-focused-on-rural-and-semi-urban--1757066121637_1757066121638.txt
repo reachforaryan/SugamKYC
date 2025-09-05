@@ -1,0 +1,26 @@
+The tech startup Sugam is developing a mobile app for KYC solutions focused on rural and semi-urban India. The app aims to address challenges such as low smartphone specifications, limited bandwidth, and varying levels of digital literacy among users. It needs to support various KYC methods, including Digilocker-based verification, document uploads (Aadhaar, PAN, DL, VoterID), face authentication, and offline functionality. The goal is to create an intuitive user experience that effectively handles these constraints while ensuring a secure and reliable verification process.
+
+The objective is to design an end-to-end KYC app solution that is user-friendly, efficient, and adaptable to the unique needs of the target audience in India.
+
+You have to outline the following key components for the KYC app:
+1. **Product Design & UX:**
+   - Strategies to assist users with low digital literacy.
+   - A detailed user flow including screens, guidance, and fail-safes, with wireframes included.
+   - Offline and low-network support features.
+
+2. **Features:**
+   - Propose 2-3 innovative features leveraging LLMs to enhance user trust and ease of use.
+   - Develop a Prioritization Matrix to determine the sequence of feature implementation.
+
+3. **Technical Architecture:**
+   - Methods for optimizing SDK size for better performance on low-end devices.
+   - Considerations for on-device versus server-side processing, particularly for face matching and liveness detection.
+   - Plans for managing low bandwidth scenarios and implementing retry/resume functionalities.
+
+4. **Miscellaneous:**
+   - Metrics for measuring the success of the app post-launch.
+   - Identification of potential security concerns and strategies to mitigate them.
+
+Assume the development team consists of individuals with varying levels of expertise in UI/UX design, software development, and data security. The team is capable of rapid iterations based on user feedback and testing.
+
+I want you to provide a comprehensive design document for the KYC app, structured into the sections mentioned above, ensuring it is actionable and detailed enough for the development team to follow effectively.
